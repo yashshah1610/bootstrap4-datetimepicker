@@ -11,3 +11,4 @@ site
 *.nupkg
 index.html
 .history
+config.bat
